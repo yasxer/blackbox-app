@@ -11,8 +11,6 @@
 
 <p align="center">
   <a href="https://github.com/yasxer/blackbox-app/releases/latest/download/BlackBox.apk"><b>⬇️ Télécharger l'APK (Android)</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/yasxer/blackbox-app/releases/latest/download/BlackBox-Demo.apk">Version démo (sans compte)</a>
 </p>
 
 ---
@@ -28,7 +26,6 @@
 <td>
 
 - **[BlackBox.apk](https://github.com/yasxer/blackbox-app/releases/latest/download/BlackBox.apk)** : l'application pour les clients du grossiste (compte validé par le grossiste).
-- **[BlackBox-Demo.apk](https://github.com/yasxer/blackbox-app/releases/latest/download/BlackBox-Demo.apk)** : version démo avec des données d'exemple. Deux boutons pour entrer comme *grossiste* ou comme *client*, rien n'est enregistré.
 - Si le téléphone le demande, autorisez l'installation depuis cette source.
 - Affiche à imprimer avec le QR code : [affiche-telechargement.pdf](assets/affiche-telechargement.pdf)
 
@@ -90,7 +87,6 @@ Le lien du QR code mène toujours à la **dernière version** : il ne change pas
   <img src="screenshots/16_clients.png" width="24%">
   <img src="screenshots/17_client.png" width="24%">
   <img src="screenshots/11_account.png" width="24%">
-  <img src="screenshots/01_login.png" width="24%">
 </p>
 
 **Mode sombre et arabe**
