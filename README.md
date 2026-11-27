@@ -102,20 +102,6 @@ Le lien du QR code mène toujours à la **dernière version** : il ne change pas
   <img src="screenshots/08_orders.png" width="24%">
 </p>
 
-## Technique
-
-| | |
-|---|---|
-| Application | **Flutter** (Android et iOS), Riverpod, animations sur mesure |
-| Données | **Supabase** : PostgreSQL, Row Level Security, fonctions SQL pour toutes les règles métier (stock, crédit, statuts) |
-| Temps réel | Supabase Realtime |
-| Notifications | **Firebase Cloud Messaging**, envoyées par une Edge Function déclenchée par la base |
-| Photos | **Cloudflare R2** (URL d'envoi signées par une Edge Function, clés jamais dans l'application) |
-| Sauvegarde | Copie de la base chaque nuit avec GitHub Actions |
-| Qualité | Tests de la base (règles, droits, stock, crédit) et tests de l'application |
-
-Le code source est privé. Ce dépôt sert à présenter l'application et à la télécharger.
-
 ---
 
 <p align="center">Réalisé par <a href="https://github.com/yasxer">@yasxer</a></p>
